@@ -57,13 +57,13 @@ export const tsumTsumData: TsumTsum[] = [
     dedication:
       "Te amo tal como eres y quiero que me cuentes tus alegrías, tus preocupaciones y tus tristezas. Quiero que sepas que no estás sola, me tienes a mí, mi amor.",
   },
-  {
-    id: 9,
-    name: "Angel",
-    image: "/images/angel.png",
-    dedication:
-      "Desde que llegaste a mi vida, te has convertido en alguien que quiero en mis días, en mis pensamientos y en mis planes. No sé cómo explicarlo, pero entre tantas personas, mi corazón encontró en ti a alguien con quien quiere compartirlo todo.",
-  },
+{
+  id: 9,
+  name: "Angel",
+  image: "/images/angel.png",
+  dedication:
+    "Eres mi ángel, mi inspiración y mi motivación. Tengo una foto tuya en mi PC y en mi celular para poder verte y recordar lo afortunado que soy de tenerte en mi vida. Te amo muchísimo, mi amor.",
+},
   {
     id: 10,
     name: "Pluto",
