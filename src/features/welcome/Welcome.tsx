@@ -106,7 +106,7 @@ function Welcome({ onContinue }: WelcomeProps) {
       <section className="welcome__content">
 
         <h1 className="welcome__title" ref={titleRef}>
-          ¡Hola, Dayana!
+          ¡Hola, MI AMOR!
         </h1>
 
         <p className="welcome__message" ref={messageRef}>

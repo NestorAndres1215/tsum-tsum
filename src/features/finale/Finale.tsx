@@ -65,7 +65,7 @@ function Finale() {
 
         <h1 className="finale__title" ref={titleRef}>
           TE AMO
-          <span>DAYANA</span>
+          <span>MI AMOR</span>
         </h1>
 
         <p className="finale__message" ref={messageRef}>
