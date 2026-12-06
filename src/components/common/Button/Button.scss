@@ -1,0 +1,65 @@
+
+@use '../../../assets/styles/variables' as *;
+
+.custom-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  min-width: 190px;
+  padding: 14px 28px;
+
+  background: linear-gradient(
+    135deg,
+    $color-primary,
+    $color-primary-dark
+  );
+
+  color: $color-white;
+
+  border-radius: $radius-full;
+
+  font-size: 1rem;
+  font-weight: 800;
+
+  box-shadow: $shadow-soft;
+
+  transition:
+    transform $transition-normal,
+    box-shadow $transition-normal,
+    background $transition-normal;
+
+  &__text {
+    position: relative;
+    z-index: 1;
+  }
+
+  &__icon {
+    font-size: 1.1rem;
+    transition: transform $transition-normal;
+  }
+
+  &:hover:not(:disabled) {
+    transform: translateY(-4px);
+    box-shadow: $shadow-card;
+
+    .custom-button__icon {
+      transform: scale(1.3) rotate(10deg);
+    }
+  }
+
+  &:active:not(:disabled) {
+    transform: scale(0.96);
+  }
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  &:focus-visible {
+    outline: 3px solid $color-accent;
+    outline-offset: 4px;
+  }
+}

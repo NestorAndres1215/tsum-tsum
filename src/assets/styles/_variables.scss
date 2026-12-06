@@ -1,0 +1,56 @@
+// ========================================
+// COLORS
+// ========================================
+
+$color-primary: #f8a8c8;
+$color-primary-dark: #e985ae;
+
+$color-secondary: #fce4ec;
+$color-background: #fff5f8;
+
+$color-white: #ffffff;
+$color-text: #75485c;
+$color-text-light: #b17b91;
+
+$color-accent: #ff80ab;
+
+// ========================================
+// TYPOGRAPHY
+// ========================================
+
+$font-primary: 'Nunito', sans-serif;
+$font-secondary: 'Quicksand', sans-serif;
+
+// ========================================
+// BORDER RADIUS
+// ========================================
+
+$radius-small: 12px;
+$radius-medium: 20px;
+$radius-large: 30px;
+$radius-full: 999px;
+
+// ========================================
+// SHADOWS
+// ========================================
+
+$shadow-soft: 0 8px 25px rgba(225, 130, 169, 0.15);
+
+$shadow-card: 0 12px 35px rgba(225, 130, 169, 0.20);
+
+// ========================================
+// TRANSITIONS
+// ========================================
+
+$transition-fast: 0.2s ease;
+$transition-normal: 0.4s ease;
+$transition-smooth: 0.6s ease;
+
+// ========================================
+// Z-INDEX
+// ========================================
+
+$z-background: 0;
+$z-content: 1;
+$z-overlay: 10;
+$z-modal: 100;

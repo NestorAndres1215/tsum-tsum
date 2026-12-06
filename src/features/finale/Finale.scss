@@ -1,0 +1,91 @@
+
+@use '../../assets/styles/variables' as *;
+
+.finale {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 100vh;
+  width: 100%;
+
+  overflow: hidden;
+  padding: 40px 20px;
+
+  background:
+    radial-gradient(
+      circle at 50% 40%,
+      #ffffff 0%,
+      #fff5f8 55%,
+      #ffe4ee 100%
+    );
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    width: 100%;
+    max-width: 700px;
+
+    text-align: center;
+  }
+
+  &__hearts {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+
+    margin-bottom: 30px;
+  }
+
+  &__heart {
+    display: inline-block;
+
+    color: $color-primary;
+
+    font-size: 35px;
+  }
+
+  &__title {
+    display: flex;
+    flex-direction: column;
+
+    color: $color-primary-dark;
+
+    font-family: $font-primary;
+    font-size: clamp(3.5rem, 12vw, 7rem);
+    font-weight: 900;
+    line-height: 1.1;
+
+    opacity: 0;
+
+    span {
+      color: $color-text;
+    }
+  }
+
+  &__message {
+    max-width: 550px;
+
+    margin-top: 35px;
+
+    color: $color-text-light;
+
+    font-family: $font-secondary;
+    font-size: clamp(1rem, 3vw, 1.2rem);
+    font-weight: 600;
+    line-height: 1.9;
+
+    opacity: 0;
+
+    strong {
+      display: inline-block;
+
+      margin-top: 15px;
+
+      color: $color-primary-dark;
+      font-size: 1.3rem;
+    }
+  }
+}
